@@ -1,0 +1,41 @@
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python caches & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+
+# Environment variables & secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Databases & generated runtime outputs
+*.db
+*.sqlite
+*.sqlite3
+outputs/*.csv
+data/processed/*.csv
+
+# Keep folder structure in Git
+!outputs/.gitkeep
+!data/processed/.gitkeep
+
+# Logs, temp files & OS/IDE clutter
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
